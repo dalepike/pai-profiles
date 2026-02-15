@@ -1,0 +1,18 @@
+{
+  "name": "pai-profiles",
+  "version": "1.0.0",
+  "description": "Manage Claude Code capability profiles - toggle skills, agents, hooks, and plugins on/off for different workflows",
+  "commands": [
+    {
+      "name": "profiles",
+      "description": "Show profile status and command builder",
+      "file": "../commands/profiles.md"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Profiles",
+      "file": "../skills/Profiles/SKILL.md"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": "2.0",
+  "name": "focused",
+  "description": "Minimal profile - only core skills enabled",
+  "skills": {
+    "mode": "allowlist",
+    "enabled": ["CORE", "Profiles"]
+  },
+  "agents": {
+    "mode": "allowlist",
+    "enabled": ["engineer", "researcher"]
+  },
+  "hooks": { "mode": "all" },
+  "plugins": { "mode": "all" }
+}

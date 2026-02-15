@@ -1,0 +1,9 @@
+{
+  "version": "2.0",
+  "name": "default",
+  "description": "All capabilities active",
+  "skills": { "mode": "all" },
+  "agents": { "mode": "all" },
+  "hooks": { "mode": "all" },
+  "plugins": { "mode": "all" }
+}

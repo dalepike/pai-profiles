@@ -1,0 +1,16 @@
+{
+  "name": "pai-profiles",
+  "version": "1.0.0",
+  "description": "Claude Code plugin for managing capability profiles - toggle skills, agents, hooks, and plugins",
+  "type": "module",
+  "bin": {
+    "pai-profiles": "./bin/pai-profiles.ts"
+  },
+  "scripts": {
+    "start": "bun run bin/pai-profiles.ts",
+    "test": "bun test"
+  },
+  "keywords": ["claude-code", "profiles", "plugin", "skills", "agents"],
+  "author": "Dale Pike",
+  "license": "MIT"
+}

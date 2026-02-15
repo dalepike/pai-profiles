@@ -1,0 +1,11 @@
+{
+  "profilesDir": "~/.claude/profiles",
+  "protectedSkills": ["CORE", "Profiles"],
+  "pluginTokenEstimates": {
+    "compound-engineering@every-marketplace": 15000
+  },
+  "provenanceFile": "~/.claude/bin/provenance.json",
+  "packsSourceDir": "~/PAI/Packs",
+  "stateDir": "~/.claude/MEMORY/State",
+  "cliCommandName": "paiprofiles"
+}
